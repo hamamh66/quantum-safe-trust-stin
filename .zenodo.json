@@ -1,0 +1,11 @@
+{
+  "title": "QS-STIN: Quantum-Safe Trust Architecture for Satellite-Terrestrial Integrated Networks",
+  "upload_type": "software",
+  "description": "Reproducible Python implementation of the QS-STIN simulation framework: SHA3-256 ledger commitments, sender-receiver tamper detection, and evidence-based trust dynamics for satellite-terrestrial integrated networks, using public NASA CMR metadata.",
+  "creators": [
+    {"name": "Saqib, Sheikh Muhammad", "affiliation": "Gomal University"},
+    {"name": "Hamam, Habib", "affiliation": "Université de Moncton", "orcid": "0000-0002-5320-1012"}
+  ],
+  "license": "MIT",
+  "keywords": ["satellite-terrestrial integrated networks", "O-RAN security", "post-quantum cryptography", "distributed ledger", "trust management"]
+}
