@@ -1,0 +1,187 @@
+{
+ "source": "https://cmr.earthdata.nasa.gov/search/collections.json?page_size=40&provider=LPCLOUD",
+ "retrieved": "2026-12-07",
+ "note": "First 20 collections with a temporal start; fields retained by the normalization operator.",
+ "collections": [
+  {
+   "concept_id": "C2218719731-LPCLOUD",
+   "short_name": "MCD43A4",
+   "version_id": "061",
+   "time_start": "2000-02-16T00:00:00.000Z",
+   "time_end": null,
+   "data_center": "LPCLOUD",
+   "processing_level_id": "3"
+  },
+  {
+   "concept_id": "C1748058432-LPCLOUD",
+   "short_name": "MOD11A1",
+   "version_id": "061",
+   "time_start": "2000-02-24T00:00:00.000Z",
+   "time_end": null,
+   "data_center": "LPCLOUD",
+   "processing_level_id": "3"
+  },
+  {
+   "concept_id": "C3974616071-LPCLOUD",
+   "short_name": "GEDI02_A",
+   "version_id": "003",
+   "time_start": "2019-04-04T00:00:00.000Z",
+   "time_end": null,
+   "data_center": "LPCLOUD",
+   "processing_level_id": "2A"
+  },
+  {
+   "concept_id": "C2021957657-LPCLOUD",
+   "short_name": "HLSL30",
+   "version_id": "2.0",
+   "time_start": "2013-04-11T00:00:00.000Z",
+   "time_end": null,
+   "data_center": "LPCLOUD",
+   "processing_level_id": "3"
+  },
+  {
+   "concept_id": "C2021957295-LPCLOUD",
+   "short_name": "HLSS30",
+   "version_id": "2.0",
+   "time_start": "2015-11-28T00:00:00.000Z",
+   "time_end": null,
+   "data_center": "LPCLOUD",
+   "processing_level_id": "3"
+  },
+  {
+   "concept_id": "C2142771958-LPCLOUD",
+   "short_name": "GEDI02_A",
+   "version_id": "002",
+   "time_start": "2019-04-04T00:00:00.000Z",
+   "time_end": "2025-07-10T23:59:59.999Z",
+   "data_center": "LPCLOUD",
+   "processing_level_id": "2A"
+  },
+  {
+   "concept_id": "C3974616135-LPCLOUD",
+   "short_name": "GEDI02_B",
+   "version_id": "003",
+   "time_start": "2019-04-04T00:00:00.000Z",
+   "time_end": null,
+   "data_center": "LPCLOUD",
+   "processing_level_id": "2B"
+  },
+  {
+   "concept_id": "C1748046084-LPCLOUD",
+   "short_name": "MYD11A1",
+   "version_id": "061",
+   "time_start": "2002-07-04T00:00:00.000Z",
+   "time_end": null,
+   "data_center": "LPCLOUD",
+   "processing_level_id": "3"
+  },
+  {
+   "concept_id": "C2763266360-LPCLOUD",
+   "short_name": "SRTMGL1",
+   "version_id": "003",
+   "time_start": "2000-02-11T00:00:00.000Z",
+   "time_end": "2000-02-21T23:59:59.000Z",
+   "data_center": "LPCLOUD",
+   "processing_level_id": "3"
+  },
+  {
+   "concept_id": "C1748066515-LPCLOUD",
+   "short_name": "MOD13Q1",
+   "version_id": "061",
+   "time_start": "2000-02-18T00:00:00.000Z",
+   "time_end": null,
+   "data_center": "LPCLOUD",
+   "processing_level_id": "3"
+  },
+  {
+   "concept_id": "C2408750690-LPCLOUD",
+   "short_name": "EMITL2ARFL",
+   "version_id": "001",
+   "time_start": "2022-08-09T00:00:00.000Z",
+   "time_end": "2026-08-31T01:26:00.000Z",
+   "data_center": "LPCLOUD",
+   "processing_level_id": "2A"
+  },
+  {
+   "concept_id": "C2142749196-LPCLOUD",
+   "short_name": "GEDI01_B",
+   "version_id": "002",
+   "time_start": "2019-04-04T00:00:00.000Z",
+   "time_end": "2025-07-10T00:23:59.999Z",
+   "data_center": "LPCLOUD",
+   "processing_level_id": "1B"
+  },
+  {
+   "concept_id": "C2343116130-LPCLOUD",
+   "short_name": "MCD43A1",
+   "version_id": "061",
+   "time_start": "2000-02-16T00:00:00.000Z",
+   "time_end": null,
+   "data_center": "LPCLOUD",
+   "processing_level_id": "3"
+  },
+  {
+   "concept_id": "C2076090826-LPCLOUD",
+   "short_name": "ECO_L2T_LSTE",
+   "version_id": "002",
+   "time_start": "2018-07-09T00:00:00.000Z",
+   "time_end": null,
+   "data_center": "LPCLOUD",
+   "processing_level_id": "2"
+  },
+  {
+   "concept_id": "C2202497474-LPCLOUD",
+   "short_name": "MOD09GA",
+   "version_id": "061",
+   "time_start": "2000-02-24T00:00:00.000Z",
+   "time_end": null,
+   "data_center": "LPCLOUD",
+   "processing_level_id": "2G"
+  },
+  {
+   "concept_id": "C2269056084-LPCLOUD",
+   "short_name": "MOD11A2",
+   "version_id": "061",
+   "time_start": "2000-02-18T00:00:00.000Z",
+   "time_end": null,
+   "data_center": "LPCLOUD",
+   "processing_level_id": "3"
+  },
+  {
+   "concept_id": "C2324689816-LPCLOUD",
+   "short_name": "MCD19A2",
+   "version_id": "061",
+   "time_start": "2000-02-24T00:00:00.000Z",
+   "time_end": null,
+   "data_center": "LPCLOUD",
+   "processing_level_id": "2G"
+  },
+  {
+   "concept_id": "C2343115666-LPCLOUD",
+   "short_name": "MOD09GQ",
+   "version_id": "061",
+   "time_start": "2000-02-24T00:00:00.000Z",
+   "time_end": null,
+   "data_center": "LPCLOUD",
+   "processing_level_id": "2G"
+  },
+  {
+   "concept_id": "C2565791021-LPCLOUD",
+   "short_name": "MOD16A2GF",
+   "version_id": "061",
+   "time_start": "2000-01-01T00:00:00.000Z",
+   "time_end": null,
+   "data_center": "LPCLOUD",
+   "processing_level_id": "4"
+  },
+  {
+   "concept_id": "C2269057787-LPCLOUD",
+   "short_name": "MYD11A2",
+   "version_id": "061",
+   "time_start": "2002-07-04T00:00:00.000Z",
+   "time_end": null,
+   "data_center": "LPCLOUD",
+   "processing_level_id": "3"
+  }
+ ]
+}

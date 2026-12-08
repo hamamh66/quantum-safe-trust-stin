@@ -7,8 +7,7 @@ authors:
   - family-names: Hamam
     given-names: Habib
     orcid: "https://orcid.org/0000-0002-5320-1012"
-version: "1.0.0"
+version: "2.0.0"
 date-released: "2026-12-07"
 license: MIT
-doi: "10.5281/zenodo.24957133"
 repository-code: "https://github.com/hamamh66/quantum-safe-trust-stin"

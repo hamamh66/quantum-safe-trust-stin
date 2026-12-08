@@ -1,0 +1,7 @@
+,Plain log,Per-record hash,Hash-chained ledger
+field modification,0.0,1.0,1.0
+modification with re-hash,0.0,0.0,1.0
+record deletion,0.0,0.0,1.0
+record reordering,0.0,0.0,1.0
+tail truncation,0.0,0.0,1.0
+in-transit modification with re-hash,0.0,0.0,0.0

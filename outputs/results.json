@@ -1,0 +1,301 @@
+{
+ "version": "2.0.0",
+ "config": {
+  "base_seed": 2026,
+  "n_runs": 30,
+  "n_tx": 2000,
+  "alpha": 0.1,
+  "beta": 0.02,
+  "t0": 1.0,
+  "window": 20,
+  "pairs": [
+   [
+    "SAT-A",
+    "GS-1",
+    0.0
+   ],
+   [
+    "SAT-A",
+    "GS-2",
+    0.05
+   ],
+   [
+    "SAT-B",
+    "GS-1",
+    0.15
+   ],
+   [
+    "SAT-B",
+    "GS-2",
+    0.3
+   ]
+  ],
+  "sweep_rates": [
+   0.0,
+   0.02,
+   0.05,
+   0.1,
+   0.15,
+   0.2,
+   0.3,
+   0.5
+  ],
+  "sweep_n_tx": 500,
+  "burst": {
+   "n_tx": 400,
+   "start": 100,
+   "end": 130,
+   "rate_in": 0.6,
+   "rate_out": 0.0
+  },
+  "matrix_trials": 500,
+  "matrix_len": 200,
+  "altitude_km": 550.0,
+  "earth_radius_km": 6371.0,
+  "elev_min_deg": 10.0,
+  "elev_max_deg": 90.0,
+  "p_outage": 0.1,
+  "mean_outage_s": 5.0,
+  "p_outage_sweep": [
+   0.0,
+   0.05,
+   0.1,
+   0.2
+  ],
+  "use_snapshot": true
+ },
+ "break_even": 0.16666666666666666,
+ "online": {
+  "injected": 7563,
+  "detection_rate": 1.0,
+  "false_rejection_rate": 0.0,
+  "field_events": 3739,
+  "payload_events": 3824
+ },
+ "pair_trust": [
+  {
+   "pair": "SAT-A to GS-1",
+   "tamper_rate": 0.0,
+   "trust_mean": 1.0,
+   "trust_std": 0.0,
+   "final_mean": 1.0,
+   "rolling_std": 0.0
+  },
+  {
+   "pair": "SAT-A to GS-2",
+   "tamper_rate": 0.05,
+   "trust_mean": 0.9807386666666669,
+   "trust_std": 0.006053870653148876,
+   "final_mean": 0.9653333333333333,
+   "rolling_std": 0.02636671064138004
+  },
+  {
+   "pair": "SAT-B to GS-1",
+   "tamper_rate": 0.15,
+   "trust_mean": 0.662616000000001,
+   "trust_std": 0.1932902830674004,
+   "final_mean": 0.660666666666668,
+   "rolling_std": 0.06822741888459105
+  },
+  {
+   "pair": "SAT-B to GS-2",
+   "tamper_rate": 0.3,
+   "trust_mean": 0.053112,
+   "trust_std": 0.011485818061928547,
+   "final_mean": 0.08266666666666668,
+   "rolling_std": 0.05145557708784936
+  }
+ ],
+ "sweep": [
+  {
+   "rule": "recovery",
+   "tamper_rate": 0.0,
+   "mean": 1.0,
+   "std": 0.0
+  },
+  {
+   "rule": "no recovery",
+   "tamper_rate": 0.0,
+   "mean": 1.0,
+   "std": 0.0
+  },
+  {
+   "rule": "recovery",
+   "tamper_rate": 0.02,
+   "mean": 0.9933439999999999,
+   "std": 0.002699754267234
+  },
+  {
+   "rule": "no recovery",
+   "tamper_rate": 0.02,
+   "mean": 0.3171733333333334,
+   "std": 0.19813096144988915
+  },
+  {
+   "rule": "recovery",
+   "tamper_rate": 0.05,
+   "mean": 0.9788106666666666,
+   "std": 0.008497567576232847
+  },
+  {
+   "rule": "no recovery",
+   "tamper_rate": 0.05,
+   "mean": 0.0013466666666666716,
+   "std": 0.005419233520897867
+  },
+  {
+   "rule": "recovery",
+   "tamper_rate": 0.1,
+   "mean": 0.9312480000000001,
+   "std": 0.030663443628731725
+  },
+  {
+   "rule": "no recovery",
+   "tamper_rate": 0.1,
+   "mean": 0.0,
+   "std": 0.0
+  },
+  {
+   "rule": "recovery",
+   "tamper_rate": 0.15,
+   "mean": 0.635306666666668,
+   "std": 0.19850425217947681
+  },
+  {
+   "rule": "no recovery",
+   "tamper_rate": 0.15,
+   "mean": 0.0,
+   "std": 0.0
+  },
+  {
+   "rule": "recovery",
+   "tamper_rate": 0.2,
+   "mean": 0.22222933333333378,
+   "std": 0.14452745657136812
+  },
+  {
+   "rule": "no recovery",
+   "tamper_rate": 0.2,
+   "mean": 0.0,
+   "std": 0.0
+  },
+  {
+   "rule": "recovery",
+   "tamper_rate": 0.3,
+   "mean": 0.06392,
+   "std": 0.019152585132074976
+  },
+  {
+   "rule": "no recovery",
+   "tamper_rate": 0.3,
+   "mean": 0.0,
+   "std": 0.0
+  },
+  {
+   "rule": "recovery",
+   "tamper_rate": 0.5,
+   "mean": 0.019903999999999995,
+   "std": 0.0027037567733905307
+  },
+  {
+   "rule": "no recovery",
+   "tamper_rate": 0.5,
+   "mean": 0.0,
+   "std": 0.0
+  }
+ ],
+ "burst": {
+  "min_trust_mean": 0.008666666666666685,
+  "min_trust_std": 0.047469288317114486,
+  "steps_to_full_mean": 48.13333333333333,
+  "steps_to_full_std": 2.501493806581942,
+  "recovered_runs": 30,
+  "final_no_recovery_mean": 0.0,
+  "final_no_recovery_std": 0.0
+ },
+ "matrix": {
+  "field modification": {
+   "Plain log": 0.0,
+   "Per-record hash": 1.0,
+   "Hash-chained ledger": 1.0
+  },
+  "modification with re-hash": {
+   "Plain log": 0.0,
+   "Per-record hash": 0.0,
+   "Hash-chained ledger": 1.0
+  },
+  "record deletion": {
+   "Plain log": 0.0,
+   "Per-record hash": 0.0,
+   "Hash-chained ledger": 1.0
+  },
+  "record reordering": {
+   "Plain log": 0.0,
+   "Per-record hash": 0.0,
+   "Hash-chained ledger": 1.0
+  },
+  "tail truncation": {
+   "Plain log": 0.0,
+   "Per-record hash": 0.0,
+   "Hash-chained ledger": 1.0
+  },
+  "in-transit modification with re-hash": {
+   "Plain log": 0.0,
+   "Per-record hash": 0.0,
+   "Hash-chained ledger": 0.0
+  }
+ },
+ "latency": {
+  "proc_us_median": 35.946000000000005,
+  "proc_us_p95": 64.6362,
+  "proc_us_mean": 41.8858614,
+  "prop_ms_median": 4.664137453065021,
+  "prop_ms_p95": 10.476941615986082,
+  "prop_ms_min": 3.6692050491520822,
+  "prop_ms_max": 12.108701240474172,
+  "wait_s_mean_given_outage": 5.021863679102311,
+  "outage_fraction": 0.09921666666666666,
+  "total_ms_median": 5.001984725429719,
+  "total_s_p95": 3.44439782834011,
+  "total_s_mean": 0.5038752023219707,
+  "proc_share_of_no_outage_latency": 0.008331457090627324
+ },
+ "latency_sweep": [
+  {
+   "p_outage": 0.0,
+   "median_ms": 4.735142473506251,
+   "p95_s": 0.010597003263067839,
+   "mean_s": 0.005635550113444041
+  },
+  {
+   "p_outage": 0.05,
+   "median_ms": 4.85937799690277,
+   "p95_s": 0.012037136575388454,
+   "mean_s": 0.2403655742390269
+  },
+  {
+   "p_outage": 0.1,
+   "median_ms": 4.969789759006082,
+   "p95_s": 3.185204518602588,
+   "mean_s": 0.4891119378054399
+  },
+  {
+   "p_outage": 0.2,
+   "median_ms": 5.414116670141316,
+   "p95_s": 6.807288878275592,
+   "mean_s": 0.9868470121580404
+  }
+ ],
+ "storage": {
+  "block_bytes_mean": 341.383,
+  "block_bytes_min": 331,
+  "block_bytes_max": 358,
+  "ledger_blocks_mean": 1747.9,
+  "ledger_blocks_std": 16.333485807404667,
+  "audit_entries_mean": 252.1,
+  "audit_entries_std": 16.333485807404667,
+  "ledger_kib_mean": 581.8613606770833,
+  "audit_kib_mean": 97.72692057291667,
+  "audit_entry_bytes_mean": 396.95536354155644
+ }
+}
