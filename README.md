@@ -1,4 +1,5 @@
 # QS-STIN: Quantum-Safe Trust Architecture for Satellite–Terrestrial Integrated Networks
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24957133.svg)](https://doi.org/10.5281/zenodo.24957133)
 
 Reproducible Python implementation of the QS-STIN simulation framework: quantum-safe (SHA3-256) ledger commitments, sender–receiver tamper detection, and evidence-based trust dynamics for multi-operator exchanges in satellite–terrestrial integrated networks (STINs).
 
@@ -30,7 +31,7 @@ NASA Common Metadata Repository, publicly accessible at https://cmr.earthdata.na
 
 ## Citation
 
-If you use this code, please cite the archived release (see `CITATION.cff`) and the associated article.
+If you use this code, please cite the archived release: https://doi.org/10.5281/zenodo.24957133 (see also `CITATION.cff`).
 
 ## License
 
