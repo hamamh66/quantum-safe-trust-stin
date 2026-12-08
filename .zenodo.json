@@ -4,10 +4,6 @@
   "description": "Reproducible Python implementation of the QS-STIN demonstrator: SHA3-256 hash-chained ledger commitments, receiver-side tamper detection, an audit log for rejected blocks, and a bounded pair-specific trust score with decay and recovery, evaluated on public NASA CMR metadata. Includes the executed notebook, the metadata snapshot, result files and figures.",
   "creators": [
     {
-      "name": "Saqib, Sheikh Muhammad",
-      "affiliation": "Gomal University"
-    },
-    {
       "name": "Hamam, Habib",
       "affiliation": "Université de Moncton",
       "orcid": "0000-0002-5320-1012"

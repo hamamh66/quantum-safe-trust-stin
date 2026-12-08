@@ -2,8 +2,6 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "QS-STIN: Quantum-Safe Trust Architecture for Satellite-Terrestrial Integrated Networks"
 authors:
-  - family-names: Saqib
-    given-names: Sheikh Muhammad
   - family-names: Hamam
     given-names: Habib
     orcid: "https://orcid.org/0000-0002-5320-1012"
